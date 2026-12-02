@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "nutrition_note": "Nutrition is calculated at runtime from the local USDA ingredient database and recipe quantities; unavailable source values are reported as missing.",
+  "recipes": [
+    {
+      "name": "Aloo Gobi",
+      "required_ingredients": ["potato", "cauliflower", "onion", "tomato", "cooking oil", "cumin seeds", "turmeric", "coriander powder", "red chili powder", "salt"],
+      "optional_ingredients": ["green peas", "ginger", "cilantro"],
+      "preparation_time_minutes": 40,
+      "cooking_instructions": ["Cut potato and cauliflower into bite-size pieces.", "Sizzle cumin in oil, then cook onion and tomato with turmeric and coriander.", "Add vegetables and a splash of water; cover and cook until tender, stirring occasionally."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 250 g)"
+    },
+    {
+      "name": "Chana Masala",
+      "required_ingredients": ["chickpeas", "onion", "tomato", "ginger", "garlic", "cooking oil", "cumin seeds", "turmeric", "coriander powder", "red chili powder", "garam masala", "salt"],
+      "optional_ingredients": ["lemon", "cilantro"],
+      "preparation_time_minutes": 35,
+      "cooking_instructions": ["Cook onion, ginger, and garlic in oil until softened.", "Add tomato and spices; cook until the tomato breaks down.", "Stir in cooked chickpeas and water, simmer for 15 minutes, and finish with lemon if desired."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 250 g)"
+    },
+    {
+      "name": "Aloo Paratha",
+      "required_ingredients": ["potato", "whole wheat flour", "cooking oil", "cumin powder", "coriander powder", "salt"],
+      "optional_ingredients": ["green chili", "cilantro", "yogurt"],
+      "preparation_time_minutes": 45,
+      "cooking_instructions": ["Mix flour with water and a pinch of salt; rest the dough for 15 minutes.", "Mash cooked potato with cumin, coriander, and salt, then stuff and roll dough portions.", "Cook each paratha on a hot pan with a little oil until browned on both sides."],
+      "servings": 4,
+      "serving_size": "1 paratha (about 150 g)"
+    },
+    {
+      "name": "Mixed Vegetable Curry",
+      "required_ingredients": ["potato", "carrot", "green peas", "capsicum", "onion", "tomato", "cooking oil", "cumin seeds", "turmeric", "coriander powder", "salt"],
+      "optional_ingredients": ["cauliflower", "coconut milk", "cilantro"],
+      "preparation_time_minutes": 40,
+      "cooking_instructions": ["Chop the vegetables into similar-sized pieces.", "Cook cumin, onion, and tomato in oil; stir in turmeric and coriander.", "Add vegetables and water, cover, and simmer until tender; add coconut milk for a creamier curry."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 275 g)"
+    },
+    {
+      "name": "Vegetable Pulao",
+      "required_ingredients": ["basmati rice", "green peas", "carrot", "potato", "onion", "cooking oil", "cumin seeds", "salt"],
+      "optional_ingredients": ["capsicum", "whole spices", "cilantro"],
+      "preparation_time_minutes": 35,
+      "cooking_instructions": ["Rinse and soak rice for 15 minutes, then drain.", "Cook cumin and onion in oil; add diced vegetables and stir for a few minutes.", "Add rice, water, and salt; cover and cook until the rice is fluffy and the vegetables are tender."],
+      "servings": 4,
+      "serving_size": "1 plate (about 300 g)"
+    },
+    {
+      "name": "Rajma Masala",
+      "required_ingredients": ["kidney beans", "onion", "tomato", "ginger", "garlic", "cooking oil", "cumin seeds", "turmeric", "red chili powder", "garam masala", "salt"],
+      "optional_ingredients": ["cream", "cilantro"],
+      "preparation_time_minutes": 50,
+      "cooking_instructions": ["Soak dried kidney beans overnight and pressure-cook until soft, or use cooked beans.", "Cook onion, ginger, and garlic in oil; add tomato and spices.", "Add beans and some cooking liquid, then simmer until the sauce thickens."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 250 g)"
+    },
+    {
+      "name": "Chole Salad",
+      "required_ingredients": ["chickpeas", "tomato", "cucumber", "onion", "lemon", "salt"],
+      "optional_ingredients": ["capsicum", "cilantro", "cumin powder"],
+      "preparation_time_minutes": 15,
+      "cooking_instructions": ["Drain and rinse cooked chickpeas.", "Dice tomato, cucumber, and onion; combine with chickpeas.", "Season with lemon juice and salt, toss, and serve chilled or at room temperature."],
+      "servings": 3,
+      "serving_size": "1 bowl (about 250 g)"
+    },
+    {
+      "name": "Vegetable Sandwich",
+      "required_ingredients": ["bread", "cucumber", "tomato", "onion", "butter", "salt"],
+      "optional_ingredients": ["carrot", "capsicum", "green chutney", "cheese"],
+      "preparation_time_minutes": 15,
+      "cooking_instructions": ["Wash and thinly slice the vegetables.", "Spread butter on bread and layer cucumber, tomato, and onion.", "Season lightly, close the sandwich, and toast if desired."],
+      "servings": 2,
+      "serving_size": "1 sandwich (about 180 g)"
+    },
+    {
+      "name": "Tomato Soup",
+      "required_ingredients": ["tomato", "onion", "cooking oil", "vegetable stock", "salt"],
+      "optional_ingredients": ["carrot", "black pepper", "cream", "bread croutons"],
+      "preparation_time_minutes": 30,
+      "cooking_instructions": ["Cook chopped onion in oil until soft; add chopped tomato and carrot if using.", "Add vegetable stock and simmer until the vegetables are tender.", "Blend until smooth, season with salt and pepper, and warm through before serving."],
+      "servings": 4,
+      "serving_size": "1 cup (about 250 ml)"
+    },
+    {
+      "name": "Cucumber Salad",
+      "required_ingredients": ["cucumber", "tomato", "onion", "lemon", "salt"],
+      "optional_ingredients": ["capsicum", "black pepper", "cilantro"],
+      "preparation_time_minutes": 10,
+      "cooking_instructions": ["Dice cucumber and tomato and finely slice the onion.", "Toss the vegetables with lemon juice and salt.", "Chill briefly and serve fresh."],
+      "servings": 3,
+      "serving_size": "1 bowl (about 180 g)"
+    },
+    {
+      "name": "Dal Tadka",
+      "required_ingredients": ["toor dal", "onion", "tomato", "garlic", "cooking oil", "cumin seeds", "turmeric", "salt"],
+      "optional_ingredients": ["red chili powder", "ghee", "cilantro"],
+      "preparation_time_minutes": 40,
+      "cooking_instructions": ["Rinse and pressure-cook toor dal with turmeric until soft.", "Cook onion and tomato in oil until softened; add salt and stir into the dal.", "Sizzle cumin and sliced garlic in a little oil, pour over the dal, and simmer briefly."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 250 g)"
+    },
+    {
+      "name": "Vegetable Khichdi",
+      "required_ingredients": ["rice", "moong dal", "carrot", "green peas", "potato", "cooking oil", "turmeric", "salt"],
+      "optional_ingredients": ["cumin seeds", "ghee", "yogurt"],
+      "preparation_time_minutes": 40,
+      "cooking_instructions": ["Rinse rice and moong dal together; dice the vegetables.", "Add rice, dal, vegetables, turmeric, salt, and water to a pot or pressure cooker.", "Cook until soft and porridge-like, adding water for a looser texture."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 300 g)"
+    },
+    {
+      "name": "Lemon Rice",
+      "required_ingredients": ["cooked rice", "lemon", "mustard seeds", "peanuts", "cooking oil", "salt"],
+      "optional_ingredients": ["green peas", "curry leaves", "turmeric"],
+      "preparation_time_minutes": 20,
+      "cooking_instructions": ["Warm oil and pop mustard seeds; add peanuts and optional curry leaves.", "Stir in cooked rice and salt until heated through.", "Turn off the heat, mix in lemon juice, and serve."],
+      "servings": 3,
+      "serving_size": "1 plate (about 250 g)"
+    },
+    {
+      "name": "Jeera Aloo",
+      "required_ingredients": ["potato", "cooking oil", "cumin seeds", "turmeric", "salt"],
+      "optional_ingredients": ["red chili powder", "lemon", "cilantro"],
+      "preparation_time_minutes": 25,
+      "cooking_instructions": ["Boil potatoes until just tender, cool, and cut into cubes.", "Sizzle cumin in oil and add turmeric and salt.", "Add potatoes and toss gently until coated and lightly browned."],
+      "servings": 4,
+      "serving_size": "1 side serving (about 180 g)"
+    },
+    {
+      "name": "Aloo Tikki",
+      "required_ingredients": ["potato", "breadcrumbs", "cooking oil", "cumin powder", "salt"],
+      "optional_ingredients": ["green peas", "red chili powder", "cilantro", "chutney"],
+      "preparation_time_minutes": 35,
+      "cooking_instructions": ["Mash boiled potatoes with breadcrumbs, cumin, and salt.", "Shape into small flat patties; fold in cooked peas if desired.", "Shallow-fry in a little oil until crisp and golden on both sides."],
+      "servings": 4,
+      "serving_size": "2 patties (about 160 g)"
+    },
+    {
+      "name": "Palak Paneer",
+      "required_ingredients": ["spinach", "paneer", "onion", "tomato", "ginger", "garlic", "cooking oil", "cumin seeds", "garam masala", "salt"],
+      "optional_ingredients": ["cream", "green chili"],
+      "preparation_time_minutes": 40,
+      "cooking_instructions": ["Blanch spinach briefly, cool, and blend to a puree.", "Cook onion, ginger, garlic, and tomato in oil with cumin and salt.", "Add spinach puree and paneer cubes; simmer gently and finish with garam masala."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 250 g)"
+    },
+    {
+      "name": "Paneer Bhurji",
+      "required_ingredients": ["paneer", "onion", "tomato", "capsicum", "cooking oil", "cumin seeds", "turmeric", "salt"],
+      "optional_ingredients": ["green chili", "cilantro", "whole wheat bread"],
+      "preparation_time_minutes": 25,
+      "cooking_instructions": ["Crumble paneer and dice onion, tomato, and capsicum.", "Cook cumin, onion, and capsicum in oil until softened; add tomato, turmeric, and salt.", "Fold in paneer and cook for a few minutes, stirring gently."],
+      "servings": 3,
+      "serving_size": "1 bowl (about 200 g)"
+    },
+    {
+      "name": "Poha",
+      "required_ingredients": ["flattened rice", "onion", "potato", "green peas", "cooking oil", "mustard seeds", "turmeric", "salt"],
+      "optional_ingredients": ["peanuts", "lemon", "cilantro"],
+      "preparation_time_minutes": 25,
+      "cooking_instructions": ["Rinse flattened rice briefly and drain until softened.", "Cook mustard seeds, onion, potato, and peas in oil; add turmeric and salt.", "Fold in the flattened rice, cover for a few minutes, and finish with lemon if desired."],
+      "servings": 3,
+      "serving_size": "1 bowl (about 250 g)"
+    },
+    {
+      "name": "Vegetable Upma",
+      "required_ingredients": ["semolina", "onion", "carrot", "green peas", "cooking oil", "mustard seeds", "salt"],
+      "optional_ingredients": ["cashews", "green chili", "lemon"],
+      "preparation_time_minutes": 30,
+      "cooking_instructions": ["Dry-roast semolina until fragrant and set aside.", "Cook mustard seeds, onion, carrot, and peas in oil.", "Add water and salt; when simmering, stir in semolina gradually and cook until fluffy."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 250 g)"
+    },
+    {
+      "name": "Baingan Bharta",
+      "required_ingredients": ["eggplant", "tomato", "onion", "garlic", "cooking oil", "cumin seeds", "salt"],
+      "optional_ingredients": ["red chili powder", "green peas", "cilantro"],
+      "preparation_time_minutes": 45,
+      "cooking_instructions": ["Roast eggplant until the skin chars and the flesh is soft; cool, peel, and mash.", "Cook cumin, onion, garlic, and tomato in oil until saucy.", "Stir in mashed eggplant and salt; cook together for 8 to 10 minutes."],
+      "servings": 4,
+      "serving_size": "1 bowl (about 220 g)"
+    },
+    {
+      "name": "Masala Dosa",
+      "required_ingredients": ["dosa batter", "potato", "onion", "cooking oil", "mustard seeds", "turmeric", "salt"],
+      "optional_ingredients": ["green peas", "curry leaves", "coconut chutney"],
+      "preparation_time_minutes": 45,
+      "cooking_instructions": ["Cook mustard seeds and onion in oil; add turmeric, salt, and mashed boiled potato.", "Spread dosa batter thinly on a hot pan and cook until crisp at the edges.", "Place the potato filling inside, fold, and serve hot."],
+      "servings": 4,
+      "serving_size": "1 dosa (about 250 g)"
+    },
+    {
+      "name": "Moong Sprout Salad",
+      "required_ingredients": ["moong sprouts", "cucumber", "tomato", "onion", "lemon", "salt"],
+      "optional_ingredients": ["carrot", "capsicum", "cumin powder"],
+      "preparation_time_minutes": 15,
+      "cooking_instructions": ["Steam sprouts briefly if a softer texture is preferred, then cool.", "Dice cucumber, tomato, and onion and combine with the sprouts.", "Season with lemon juice and salt; toss just before serving."],
+      "servings": 3,
+      "serving_size": "1 bowl (about 220 g)"
+    },
+    {
+      "name": "Capsicum Potato Stir-Fry",
+      "required_ingredients": ["capsicum", "potato", "onion", "cooking oil", "cumin seeds", "salt"],
+      "optional_ingredients": ["tomato", "turmeric", "red chili powder"],
+      "preparation_time_minutes": 30,
+      "cooking_instructions": ["Parboil potatoes and cut them into cubes.", "Cook cumin and onion in oil; add capsicum and cook until slightly tender.", "Add potato and salt, then stir-fry until the edges are lightly browned."],
+      "servings": 3,
+      "serving_size": "1 bowl (about 220 g)"
+    },
+    {
+      "name": "Carrot Peas Sabzi",
+      "required_ingredients": ["carrot", "green peas", "onion", "cooking oil", "cumin seeds", "salt"],
+      "optional_ingredients": ["potato", "tomato", "coriander powder"],
+      "preparation_time_minutes": 25,
+      "cooking_instructions": ["Dice carrots and slice the onion.", "Cook cumin and onion in oil, then add carrots, peas, salt, and a splash of water.", "Cover and cook until tender, stirring once or twice."],
+      "servings": 3,
+      "serving_size": "1 bowl (about 200 g)"
+    },
+    {
+      "name": "Tomato Cucumber Kachumber",
+      "required_ingredients": ["tomato", "cucumber", "onion", "lemon", "salt"],
+      "optional_ingredients": ["capsicum", "green chili", "cilantro"],
+      "preparation_time_minutes": 10,
+      "cooking_instructions": ["Chop tomato, cucumber, and onion into small even pieces.", "Toss with lemon juice and salt.", "Serve immediately as a fresh side salad."],
+      "servings": 3,
+      "serving_size": "1 small bowl (about 150 g)"
+    }
+  ]
+}

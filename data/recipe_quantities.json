@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "unit": "grams",
+  "basis": "Amounts are estimated edible ingredient weights before cooking. Dry grains and pulses are weighed dry; optional ingredients and added water are excluded. Quantities are practical recipe estimates, not measured laboratory portions.",
+  "recipes": {
+    "Aloo Gobi": {
+      "ingredients_g": {"potato": 400, "cauliflower": 400, "onion": 100, "tomato": 120, "cooking oil": 30, "cumin seeds": 3, "turmeric": 2, "coriander powder": 4, "red chili powder": 1, "salt": 4}
+    },
+    "Chana Masala": {
+      "ingredients_g": {"chickpeas": 240, "onion": 150, "tomato": 200, "ginger": 15, "garlic": 15, "cooking oil": 24, "cumin seeds": 3, "turmeric": 2, "coriander powder": 6, "red chili powder": 2, "garam masala": 3, "salt": 4}
+    },
+    "Aloo Paratha": {
+      "ingredients_g": {"potato": 400, "whole wheat flour": 300, "cooking oil": 28, "cumin powder": 3, "coriander powder": 4, "salt": 4}
+    },
+    "Mixed Vegetable Curry": {
+      "ingredients_g": {"potato": 250, "carrot": 200, "green peas": 150, "capsicum": 150, "onion": 120, "tomato": 180, "cooking oil": 30, "cumin seeds": 3, "turmeric": 2, "coriander powder": 5, "salt": 5}
+    },
+    "Vegetable Pulao": {
+      "ingredients_g": {"basmati rice": 280, "green peas": 120, "carrot": 100, "potato": 150, "onion": 120, "cooking oil": 24, "cumin seeds": 3, "salt": 5}
+    },
+    "Rajma Masala": {
+      "ingredients_g": {"kidney beans": 240, "onion": 150, "tomato": 200, "ginger": 15, "garlic": 15, "cooking oil": 24, "cumin seeds": 3, "turmeric": 2, "red chili powder": 2, "garam masala": 3, "salt": 4}
+    },
+    "Chole Salad": {
+      "ingredients_g": {"chickpeas": 180, "tomato": 180, "cucumber": 180, "onion": 90, "lemon juice": 60, "salt": 3}
+    },
+    "Vegetable Sandwich": {
+      "ingredients_g": {"bread": 120, "cucumber": 100, "tomato": 100, "onion": 30, "butter": 20, "salt": 2}
+    },
+    "Tomato Soup": {
+      "ingredients_g": {"tomato": 600, "onion": 100, "cooking oil": 15, "vegetable stock": 500, "salt": 4}
+    },
+    "Cucumber Salad": {
+      "ingredients_g": {"cucumber": 300, "tomato": 150, "onion": 60, "lemon juice": 45, "salt": 3}
+    },
+    "Dal Tadka": {
+      "ingredients_g": {"toor dal": 240, "onion": 120, "tomato": 160, "garlic": 12, "cooking oil": 24, "cumin seeds": 3, "turmeric": 2, "salt": 4}
+    },
+    "Vegetable Khichdi": {
+      "ingredients_g": {"rice": 160, "moong dal": 160, "carrot": 120, "green peas": 100, "potato": 150, "cooking oil": 24, "turmeric": 2, "salt": 4}
+    },
+    "Lemon Rice": {
+      "ingredients_g": {"rice": 160, "lemon juice": 60, "mustard seeds": 3, "peanuts": 30, "cooking oil": 24, "salt": 4},
+      "notes": ["Cooked rice is represented by its estimated dry-rice equivalent before water is added."]
+    },
+    "Jeera Aloo": {
+      "ingredients_g": {"potato": 600, "cooking oil": 28, "cumin seeds": 3, "turmeric": 2, "salt": 4}
+    },
+    "Aloo Tikki": {
+      "ingredients_g": {"potato": 600, "breadcrumbs": 60, "cooking oil": 40, "cumin powder": 3, "salt": 4}
+    },
+    "Palak Paneer": {
+      "ingredients_g": {"spinach": 500, "paneer": 400, "onion": 100, "tomato": 120, "ginger": 12, "garlic": 12, "cooking oil": 24, "cumin seeds": 3, "garam masala": 3, "salt": 4}
+    },
+    "Paneer Bhurji": {
+      "ingredients_g": {"paneer": 300, "onion": 100, "tomato": 100, "capsicum": 100, "cooking oil": 24, "cumin seeds": 3, "turmeric": 2, "salt": 4}
+    },
+    "Poha": {
+      "ingredients_g": {"flattened rice": 180, "onion": 120, "potato": 100, "green peas": 80, "cooking oil": 20, "mustard seeds": 3, "turmeric": 1, "salt": 4}
+    },
+    "Vegetable Upma": {
+      "ingredients_g": {"semolina": 200, "onion": 100, "carrot": 100, "green peas": 80, "cooking oil": 20, "mustard seeds": 3, "salt": 4}
+    },
+    "Baingan Bharta": {
+      "ingredients_g": {"eggplant": 500, "tomato": 150, "onion": 100, "garlic": 12, "cooking oil": 20, "cumin seeds": 3, "salt": 4}
+    },
+    "Masala Dosa": {
+      "ingredients_g": {"rice": 240, "urad dal": 60, "potato": 300, "onion": 120, "cooking oil": 20, "mustard seeds": 3, "turmeric": 2, "salt": 4},
+      "notes": ["Dosa batter is represented as an estimated 4:1 dry-rice-to-urad-dal mixture; the urad-dal nutrient record is unavailable."]
+    },
+    "Moong Sprout Salad": {
+      "ingredients_g": {"moong sprouts": 300, "cucumber": 120, "tomato": 120, "onion": 60, "lemon juice": 45, "salt": 3}
+    },
+    "Capsicum Potato Stir-Fry": {
+      "ingredients_g": {"capsicum": 250, "potato": 300, "onion": 100, "cooking oil": 20, "cumin seeds": 3, "salt": 4}
+    },
+    "Carrot Peas Sabzi": {
+      "ingredients_g": {"carrot": 300, "green peas": 200, "onion": 80, "cooking oil": 20, "cumin seeds": 3, "salt": 4}
+    },
+    "Tomato Cucumber Kachumber": {
+      "ingredients_g": {"tomato": 180, "cucumber": 180, "onion": 60, "lemon juice": 45, "salt": 3}
+    }
+  }
+}

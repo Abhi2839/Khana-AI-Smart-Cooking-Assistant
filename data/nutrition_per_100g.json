@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "source": "USDA FoodData Central, SR Legacy (April 2018 download)",
+  "source_url": "https://fdc.nal.usda.gov/download-datasets/",
+  "basis": "Nutrient values are per 100 g edible portion. Raw values are used where available; source descriptions and documented proxies are included below.",
+  "nutrient_keys": {
+    "calories_kcal": "Energy (kcal)",
+    "protein_g": "Protein (g)",
+    "carbohydrates_g": "Carbohydrate, by difference (g)",
+    "fat_g": "Total lipid (fat) (g)",
+    "fiber_g": "Fiber, total dietary (g)"
+  },
+  "ingredients": {
+    "tomato": {
+      "fdc_id": 170457,
+      "source_description": "Tomatoes, red, ripe, raw, year round average",
+      "values_per_100g": {"calories_kcal": 18, "protein_g": 0.88, "carbohydrates_g": 3.89, "fat_g": 0.2, "fiber_g": 1.2}
+    },
+    "potato": {
+      "fdc_id": 170026,
+      "source_description": "Potatoes, flesh and skin, raw",
+      "values_per_100g": {"calories_kcal": 77, "protein_g": 2.05, "carbohydrates_g": 17.49, "fat_g": 0.09, "fiber_g": 2.1}
+    },
+    "onion": {
+      "fdc_id": 170000,
+      "source_description": "Onions, raw",
+      "values_per_100g": {"calories_kcal": 40, "protein_g": 1.1, "carbohydrates_g": 9.34, "fat_g": 0.1, "fiber_g": 1.7}
+    },
+    "carrot": {
+      "fdc_id": 170393,
+      "source_description": "Carrots, raw",
+      "values_per_100g": {"calories_kcal": 41, "protein_g": 0.93, "carbohydrates_g": 9.58, "fat_g": 0.24, "fiber_g": 2.8}
+    },
+    "cucumber": {
+      "fdc_id": 168409,
+      "source_description": "Cucumber, with peel, raw",
+      "values_per_100g": {"calories_kcal": 15, "protein_g": 0.65, "carbohydrates_g": 3.63, "fat_g": 0.11, "fiber_g": 0.5}
+    },
+    "cauliflower": {
+      "fdc_id": 169986,
+      "source_description": "Cauliflower, raw",
+      "values_per_100g": {"calories_kcal": 25, "protein_g": 1.92, "carbohydrates_g": 4.97, "fat_g": 0.28, "fiber_g": 2.0}
+    },
+    "chickpeas": {
+      "fdc_id": 173756,
+      "source_description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+      "values_per_100g": {"calories_kcal": 378, "protein_g": 20.47, "carbohydrates_g": 62.95, "fat_g": 6.04, "fiber_g": 12.2}
+    },
+    "green peas": {
+      "fdc_id": 170419,
+      "source_description": "Peas, green, raw",
+      "values_per_100g": {"calories_kcal": 81, "protein_g": 5.42, "carbohydrates_g": 14.45, "fat_g": 0.4, "fiber_g": 5.7}
+    },
+    "capsicum": {
+      "fdc_id": 170427,
+      "source_description": "Peppers, sweet, green, raw",
+      "mapping_note": "Green sweet pepper is used as the closest USDA raw-food record for capsicum; varieties differ.",
+      "values_per_100g": {"calories_kcal": 20, "protein_g": 0.86, "carbohydrates_g": 4.64, "fat_g": 0.17, "fiber_g": 1.7}
+    },
+    "eggplant": {
+      "fdc_id": 169228,
+      "source_description": "Eggplant, raw",
+      "values_per_100g": {"calories_kcal": 25, "protein_g": 0.98, "carbohydrates_g": 5.88, "fat_g": 0.18, "fiber_g": 3.0}
+    },
+    "garlic": {
+      "fdc_id": 169230,
+      "source_description": "Garlic, raw",
+      "values_per_100g": {"calories_kcal": 149, "protein_g": 6.36, "carbohydrates_g": 33.06, "fat_g": 0.5, "fiber_g": 2.1}
+    },
+    "ginger": {
+      "fdc_id": 169231,
+      "source_description": "Ginger root, raw",
+      "values_per_100g": {"calories_kcal": 80, "protein_g": 1.82, "carbohydrates_g": 17.77, "fat_g": 0.75, "fiber_g": 2.0}
+    },
+    "lemon juice": {
+      "fdc_id": 167747,
+      "source_description": "Lemon juice, raw",
+      "values_per_100g": {"calories_kcal": 22, "protein_g": 0.35, "carbohydrates_g": 6.9, "fat_g": 0.24, "fiber_g": 0.3}
+    },
+    "kidney beans": {
+      "fdc_id": 175193,
+      "source_description": "Beans, kidney, all types, mature seeds, raw",
+      "values_per_100g": {"calories_kcal": 333, "protein_g": 23.58, "carbohydrates_g": 60.01, "fat_g": 0.83, "fiber_g": 24.9}
+    },
+    "moong dal": {
+      "fdc_id": 174256,
+      "source_description": "Mung beans, mature seeds, raw",
+      "mapping_note": "Whole raw mung beans are used as the reference for dry split moong dal.",
+      "values_per_100g": {"calories_kcal": 347, "protein_g": 23.86, "carbohydrates_g": 62.62, "fat_g": 1.15, "fiber_g": 16.3}
+    },
+    "moong sprouts": {
+      "fdc_id": 169957,
+      "source_description": "Mung beans, mature seeds, sprouted, raw",
+      "values_per_100g": {"calories_kcal": 30, "protein_g": 3.04, "carbohydrates_g": 5.94, "fat_g": 0.18, "fiber_g": 1.8}
+    },
+    "toor dal": {
+      "fdc_id": 172436,
+      "source_description": "Pigeon peas (red gram), mature seeds, raw",
+      "mapping_note": "Raw mature pigeon peas are used for dry toor dal.",
+      "values_per_100g": {"calories_kcal": 343, "protein_g": 21.7, "carbohydrates_g": 62.78, "fat_g": 1.49, "fiber_g": 15.0}
+    },
+    "peanuts": {
+      "fdc_id": 172430,
+      "source_description": "Peanuts, all types, raw",
+      "values_per_100g": {"calories_kcal": 567, "protein_g": 25.8, "carbohydrates_g": 16.13, "fat_g": 49.24, "fiber_g": 8.5}
+    },
+    "spinach": {
+      "fdc_id": 168462,
+      "source_description": "Spinach, raw",
+      "values_per_100g": {"calories_kcal": 23, "protein_g": 2.86, "carbohydrates_g": 3.63, "fat_g": 0.39, "fiber_g": 2.2}
+    },
+    "rice": {
+      "fdc_id": 169756,
+      "source_description": "Rice, white, long-grain, regular, raw, unenriched",
+      "values_per_100g": {"calories_kcal": 365, "protein_g": 7.13, "carbohydrates_g": 79.95, "fat_g": 0.66, "fiber_g": 1.3}
+    },
+    "basmati rice": {
+      "fdc_id": 169756,
+      "source_description": "Rice, white, long-grain, regular, raw, unenriched",
+      "mapping_note": "Generic raw long-grain white rice is used as a proxy; basmati-specific values may differ.",
+      "values_per_100g": {"calories_kcal": 365, "protein_g": 7.13, "carbohydrates_g": 79.95, "fat_g": 0.66, "fiber_g": 1.3}
+    },
+    "flattened rice": {
+      "fdc_id": 169756,
+      "source_description": "Rice, white, long-grain, regular, raw, unenriched",
+      "mapping_note": "Raw white rice is used as a dry-grain proxy because no matching flattened-rice record is included in this local reference.",
+      "values_per_100g": {"calories_kcal": 365, "protein_g": 7.13, "carbohydrates_g": 79.95, "fat_g": 0.66, "fiber_g": 1.3}
+    },
+    "bread": {
+      "fdc_id": 174924,
+      "source_description": "Bread, white, commercially prepared (includes soft bread crumbs)",
+      "mapping_note": "Generic commercially prepared white bread is used; bread recipes and brands vary.",
+      "values_per_100g": {"calories_kcal": 266, "protein_g": 8.85, "carbohydrates_g": 49.42, "fat_g": 3.33, "fiber_g": 2.7}
+    },
+    "breadcrumbs": {
+      "fdc_id": 174928,
+      "source_description": "Bread, crumbs, dry, grated, plain",
+      "values_per_100g": {"calories_kcal": 395, "protein_g": 13.35, "carbohydrates_g": 71.98, "fat_g": 5.3, "fiber_g": 4.5}
+    },
+    "butter": {
+      "fdc_id": 173410,
+      "source_description": "Butter, salted",
+      "mapping_note": "Dietary fiber is set to 0 because butter is a dairy fat and the source record does not report fiber.",
+      "values_per_100g": {"calories_kcal": 717, "protein_g": 0.85, "carbohydrates_g": 0.06, "fat_g": 81.11, "fiber_g": 0}
+    },
+    "cooking oil": {
+      "fdc_id": 171411,
+      "source_description": "Oil, soybean, salad or cooking",
+      "mapping_note": "Soybean oil is used as a generic cooking-oil proxy; actual oils vary.",
+      "values_per_100g": {"calories_kcal": 884, "protein_g": 0, "carbohydrates_g": 0, "fat_g": 100, "fiber_g": 0}
+    },
+    "coriander powder": {
+      "fdc_id": 170922,
+      "source_description": "Spices, coriander seed",
+      "mapping_note": "USDA coriander-seed values are used for ground coriander; grinding does not add ingredients.",
+      "values_per_100g": {"calories_kcal": 298, "protein_g": 12.37, "carbohydrates_g": 54.99, "fat_g": 17.77, "fiber_g": 41.9}
+    },
+    "cumin seeds": {
+      "fdc_id": 170923,
+      "source_description": "Spices, cumin seed",
+      "values_per_100g": {"calories_kcal": 375, "protein_g": 17.81, "carbohydrates_g": 44.24, "fat_g": 22.27, "fiber_g": 10.5}
+    },
+    "cumin powder": {
+      "fdc_id": 170923,
+      "source_description": "Spices, cumin seed",
+      "mapping_note": "USDA cumin-seed values are used for ground cumin.",
+      "values_per_100g": {"calories_kcal": 375, "protein_g": 17.81, "carbohydrates_g": 44.24, "fat_g": 22.27, "fiber_g": 10.5}
+    },
+    "garam masala": {
+      "fdc_id": 170924,
+      "source_description": "Spices, curry powder",
+      "mapping_note": "USDA curry powder is used as a documented spice-blend proxy; garam masala recipes vary.",
+      "values_per_100g": {"calories_kcal": 325, "protein_g": 14.29, "carbohydrates_g": 55.83, "fat_g": 14.01, "fiber_g": 53.2}
+    },
+    "mustard seeds": {
+      "fdc_id": 170929,
+      "source_description": "Spices, mustard seed, ground",
+      "mapping_note": "Ground mustard-seed values are used for whole mustard seeds.",
+      "values_per_100g": {"calories_kcal": 508, "protein_g": 26.08, "carbohydrates_g": 28.09, "fat_g": 36.24, "fiber_g": 12.2}
+    },
+    "red chili powder": {
+      "fdc_id": 170932,
+      "source_description": "Spices, pepper, red or cayenne",
+      "mapping_note": "USDA red/cayenne pepper is used as a proxy for ground red chili; varieties differ.",
+      "values_per_100g": {"calories_kcal": 318, "protein_g": 12.01, "carbohydrates_g": 56.63, "fat_g": 17.27, "fiber_g": 27.2}
+    },
+    "semolina": {
+      "fdc_id": 168933,
+      "source_description": "Semolina, unenriched",
+      "values_per_100g": {"calories_kcal": 360, "protein_g": 12.68, "carbohydrates_g": 72.83, "fat_g": 1.05, "fiber_g": 3.9}
+    },
+    "turmeric": {
+      "fdc_id": 172231,
+      "source_description": "Spices, turmeric, ground",
+      "values_per_100g": {"calories_kcal": 312, "protein_g": 9.68, "carbohydrates_g": 67.14, "fat_g": 3.25, "fiber_g": 22.7}
+    },
+    "whole wheat flour": {
+      "fdc_id": 168893,
+      "source_description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",
+      "values_per_100g": {"calories_kcal": 340, "protein_g": 13.21, "carbohydrates_g": 71.97, "fat_g": 2.5, "fiber_g": 10.7}
+    },
+    "vegetable stock": {
+      "fdc_id": 171583,
+      "source_description": "Soup, vegetable broth, ready to serve",
+      "values_per_100g": {"calories_kcal": 5, "protein_g": 0.24, "carbohydrates_g": 0.93, "fat_g": 0.07, "fiber_g": 0}
+    },
+    "salt": {
+      "fdc_id": 173468,
+      "source_description": "Salt, table",
+      "values_per_100g": {"calories_kcal": 0, "protein_g": 0, "carbohydrates_g": 0, "fat_g": 0, "fiber_g": 0}
+    }
+  },
+  "unavailable_ingredients": {
+    "paneer": {
+      "reason": "No suitable paneer nutrient record is present in the selected USDA SR Legacy release; recipe totals are unavailable rather than substituted with a different cheese."
+    },
+    "urad dal": {
+      "reason": "No suitable raw urad-dal record is present in the selected USDA SR Legacy release; the masala-dosa estimate excludes this batter component."
+    }
+  }
+}

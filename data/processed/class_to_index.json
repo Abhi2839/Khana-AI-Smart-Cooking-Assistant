@@ -1,0 +1,14 @@
+{
+  "tomato": 0,
+  "potato": 1,
+  "onion": 2,
+  "carrot": 3,
+  "cucumber": 4,
+  "apple": 5,
+  "banana": 6,
+  "lemon": 7,
+  "chickpeas": 8,
+  "kidney beans": 9,
+  "green peas": 10,
+  "capsicum": 11
+}
